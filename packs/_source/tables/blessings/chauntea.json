@@ -1,0 +1,341 @@
+{
+  "_id": "CROgD1dPKGii4A8m",
+  "name": "Blessings — Chauntea",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "_id": "1Wf7Ga3dFF9KrtSx",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046822,
+        "modifiedTime": 1785196046822,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The crops you touch for the rest of the day grow a season's worth of growth in a single night.",
+      "name": "",
+      "_key": "!tables.results!CROgD1dPKGii4A8m.1Wf7Ga3dFF9KrtSx"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "_id": "dmtcawgBVTKe4WC3",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046822,
+        "modifiedTime": 1785196046822,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "For the next 24 hours, any wound you tend with your own two hands closes a little faster, restoring an extra 1d4 hit points when you administer first aid.",
+      "name": "",
+      "_key": "!tables.results!CROgD1dPKGii4A8m.dmtcawgBVTKe4WC3"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "_id": "YjnrLUe1bEjbufz4",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046822,
+        "modifiedTime": 1785196046822,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You may plant a single seed that will, by the next dawn, grow into whatever fruit-bearing plant you most needed -- once, and only once, until you've truly earned her favor again.",
+      "name": "",
+      "_key": "!tables.results!CROgD1dPKGii4A8m.YjnrLUe1bEjbufz4"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "_id": "PLmZsbJw5UXUYICh",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046822,
+        "modifiedTime": 1785196046822,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Animals of the field and farm regard you as one of their own for the next day, refusing to bolt or panic in your presence.",
+      "name": "",
+      "_key": "!tables.results!CROgD1dPKGii4A8m.PLmZsbJw5UXUYICh"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "_id": "OgZN1xYmX5S22ZfV",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046822,
+        "modifiedTime": 1785196046822,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The next meal you share with others, however meager, leaves everyone at the table feeling as though they've eaten their fill.",
+      "name": "",
+      "_key": "!tables.results!CROgD1dPKGii4A8m.OgZN1xYmX5S22ZfV"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "_id": "ZvbxqEB62tlEYOVV",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046822,
+        "modifiedTime": 1785196046822,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "For the next day, you can tell at a glance whether soil is fertile, poisoned, or cursed, simply by resting your palm against it.",
+      "name": "",
+      "_key": "!tables.results!CROgD1dPKGii4A8m.ZvbxqEB62tlEYOVV"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "_id": "H9FXjAaByT2Njokt",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046822,
+        "modifiedTime": 1785196046822,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "A single flower blooms wherever you kneel to pray, out of season, out of place, and impossibly alive.",
+      "name": "",
+      "_key": "!tables.results!CROgD1dPKGii4A8m.H9FXjAaByT2Njokt"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "_id": "dmud0AeB0oS2ples",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046822,
+        "modifiedTime": 1785196046822,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "For the next 24 hours, you don't need to eat or drink to avoid exhaustion, sustained by her quiet abundance.",
+      "name": "",
+      "_key": "!tables.results!CROgD1dPKGii4A8m.dmud0AeB0oS2ples"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        9,
+        9
+      ],
+      "_id": "aRDHt7Eh4dD48GAz",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046822,
+        "modifiedTime": 1785196046822,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The next creature you deal a killing blow to, you may instead choose to leave at 1 hit point instead -- an unearned mercy, granted once.",
+      "name": "",
+      "_key": "!tables.results!CROgD1dPKGii4A8m.aRDHt7Eh4dD48GAz"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "_id": "D2qcqBwapZEaXMZf",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046822,
+        "modifiedTime": 1785196046822,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "For the next day, any rope, vine, or cord you tie holds with unnatural strength, as though the plant fibers remembered growing.",
+      "name": "",
+      "_key": "!tables.results!CROgD1dPKGii4A8m.D2qcqBwapZEaXMZf"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "_id": "pFshfNppccpeOdrS",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046822,
+        "modifiedTime": 1785196046822,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "Once before your next long rest, you can calm a panicking or stampeding group of beasts or livestock with nothing but your raised hand and a steady voice.",
+      "name": "",
+      "_key": "!tables.results!CROgD1dPKGii4A8m.pFshfNppccpeOdrS"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "_id": "CFOz7DqqQeum3Waj",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046822,
+        "modifiedTime": 1785196046822,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The ground beneath your bedroll is unnaturally comfortable and warm for the rest of the night, no matter the season or terrain.",
+      "name": "",
+      "_key": "!tables.results!CROgD1dPKGii4A8m.CFOz7DqqQeum3Waj"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785196046822,
+    "modifiedTime": 1785196046822,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d12",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!CROgD1dPKGii4A8m"
+}

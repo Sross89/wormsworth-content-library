@@ -1,0 +1,341 @@
+{
+  "_id": "p4gpsfDNJuJv3TkH",
+  "name": "Blessings — Dumathoin",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        1,
+        1
+      ],
+      "_id": "MtsqzytUZG5FDw8Z",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046823,
+        "modifiedTime": 1785196046823,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "For the next 24 hours, you can sense the general direction of the nearest vein of precious metal or gemstone within 100 feet, the way you'd feel a draft.",
+      "name": "",
+      "_key": "!tables.results!p4gpsfDNJuJv3TkH.MtsqzytUZG5FDw8Z"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        2,
+        2
+      ],
+      "_id": "hMZ3o8IYA7UPm51a",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046823,
+        "modifiedTime": 1785196046823,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The next stone wall or rock face you place your palm against reveals, in your mind's eye, whether anything is hidden or buried within 10 feet of it.",
+      "name": "",
+      "_key": "!tables.results!p4gpsfDNJuJv3TkH.hMZ3o8IYA7UPm51a"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        3,
+        3
+      ],
+      "_id": "aitR6GkAQoYQZ92N",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046823,
+        "modifiedTime": 1785196046823,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "For the next day, you have advantage on any check made to recall the history or origin of a mundane stone, metal, or gem you're holding.",
+      "name": "",
+      "_key": "!tables.results!p4gpsfDNJuJv3TkH.aitR6GkAQoYQZ92N"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        4,
+        4
+      ],
+      "_id": "j2krH8AXZK1sok6a",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046823,
+        "modifiedTime": 1785196046823,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The next grave or tomb you stand vigil over for at least ten minutes will not be disturbed by scavengers or vermin for a full year.",
+      "name": "",
+      "_key": "!tables.results!p4gpsfDNJuJv3TkH.j2krH8AXZK1sok6a"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        5,
+        5
+      ],
+      "_id": "oG6riHoLDrGD64tA",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046823,
+        "modifiedTime": 1785196046823,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "For the next 24 hours, you can hold your breath twice as long as normal, your lungs briefly remembering ancestors who lived and worked underground.",
+      "name": "",
+      "_key": "!tables.results!p4gpsfDNJuJv3TkH.oG6riHoLDrGD64tA"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        6,
+        6
+      ],
+      "_id": "bT68oX1ItCFTMoqX",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046823,
+        "modifiedTime": 1785196046823,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You may ask a single question of the bones of the honored dead nearby, so long as they were buried with respect; you get one true, if cryptic, answer.",
+      "name": "",
+      "_key": "!tables.results!p4gpsfDNJuJv3TkH.bT68oX1ItCFTMoqX"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        7,
+        7
+      ],
+      "_id": "R9HRldftx3ip7YgY",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046823,
+        "modifiedTime": 1785196046823,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "For the next day, tunnels and mine shafts never feel as though they're closing in on you, no matter how tight the space.",
+      "name": "",
+      "_key": "!tables.results!p4gpsfDNJuJv3TkH.R9HRldftx3ip7YgY"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        8,
+        8
+      ],
+      "_id": "59oHfaVq8D6LGeUq",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046823,
+        "modifiedTime": 1785196046823,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The next weapon or tool you forge or repair with your own hands is unusually well-balanced, granting a faint, lasting sense of pride to whoever wields it.",
+      "name": "",
+      "_key": "!tables.results!p4gpsfDNJuJv3TkH.59oHfaVq8D6LGeUq"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        9,
+        9
+      ],
+      "_id": "ukaGIPmNdYkhgDlo",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046823,
+        "modifiedTime": 1785196046823,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "For the next 24 hours, you can tell, simply by weighing a gem or coin in your palm, whether it is genuine or a clever fake.",
+      "name": "",
+      "_key": "!tables.results!p4gpsfDNJuJv3TkH.ukaGIPmNdYkhgDlo"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        10,
+        10
+      ],
+      "_id": "qSk5S2IOi4U0zpbN",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046823,
+        "modifiedTime": 1785196046823,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "You may mark a single stone with your thumb; it will always be warm to the touch afterward, and you will always know its exact location, however far you travel.",
+      "name": "",
+      "_key": "!tables.results!p4gpsfDNJuJv3TkH.qSk5S2IOi4U0zpbN"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        11,
+        11
+      ],
+      "_id": "wS9mld2Lk2ohhyb9",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046823,
+        "modifiedTime": 1785196046823,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "For the next day, digging or mining by hand tires you only half as much as it should.",
+      "name": "",
+      "_key": "!tables.results!p4gpsfDNJuJv3TkH.wS9mld2Lk2ohhyb9"
+    },
+    {
+      "type": "text",
+      "drawn": false,
+      "range": [
+        12,
+        12
+      ],
+      "_id": "5RY6pRDFQgmyZU6B",
+      "img": "icons/svg/d20-black.svg",
+      "weight": 1,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785196046823,
+        "modifiedTime": 1785196046823,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "description": "The next secret you deliberately choose to bury and never speak of again, you will never accidentally reveal, not even under magical compulsion, for as long as you keep faith with your choice.",
+      "name": "",
+      "_key": "!tables.results!p4gpsfDNJuJv3TkH.5RY6pRDFQgmyZU6B"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785196046823,
+    "modifiedTime": 1785196046823,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d12",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!p4gpsfDNJuJv3TkH"
+}

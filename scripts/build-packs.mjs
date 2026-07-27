@@ -15,7 +15,8 @@ for (const packName of PACK_NAMES) {
     "--type", "Module",
     "--id", MODULE_ID,
     "--in", `packs/_source/${packName}`,
-    "--out", "packs"
+    "--out", "packs",
+    "--recursive"
   ], { stdio: "inherit", shell: true });
 }
 

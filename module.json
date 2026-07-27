@@ -2,7 +2,7 @@
   "id": "wormsworth-content-library",
   "title": "Wormsworth's Content Library",
   "description": "Shared content compendiums (humanoid NPC templates, flavor/name roll tables, and trinket items) for Wormsworth's suite of Foundry modules.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "compatibility": {
     "minimum": "13",
     "verified": "14"

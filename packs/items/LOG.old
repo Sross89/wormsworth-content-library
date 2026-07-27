@@ -1,5 +1,3 @@
-2026/07/27-17:35:42.380 6fdc Delete type=3 #1
-2026/07/27-17:35:42.477 8bc0 Level-0 table #5: started
-2026/07/27-17:35:42.480 8bc0 Level-0 table #5: 101065 bytes OK
-2026/07/27-17:35:42.484 8bc0 Delete type=0 #3
-2026/07/27-17:35:42.484 8bc0 Manual compaction at level-0 from '!items!073XD2JRH4KaD3zd' @ 72057594037927935 : 1 .. '!items!zuWnE9x4tAp6GCwS' @ 0 : 0; will stop at (end)
+2026/07/27-17:35:54.873 5b5c Recovering log #4
+2026/07/27-17:35:54.880 5b5c Delete type=0 #4
+2026/07/27-17:35:54.880 5b5c Delete type=3 #2
