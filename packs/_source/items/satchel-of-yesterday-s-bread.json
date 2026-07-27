@@ -1,0 +1,75 @@
+{
+  "_id": "myNdHaawv558fl5M",
+  "name": "Satchel of Yesterday's Bread",
+  "type": "equipment",
+  "img": "icons/commodities/treasure/broach-cameo-gold.webp",
+  "system": {
+    "description": {
+      "value": "<p>Once per day, reach in to pull out a loaf of bread -- always exactly one day stale, still edible, occasionally still bearing yesterday's headlines pressed into the crust from wherever it was baked.</p>",
+      "chat": ""
+    },
+    "source": {
+      "custom": "",
+      "book": "",
+      "page": "",
+      "license": "",
+      "rules": "2024"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 101,
+      "denomination": "gp"
+    },
+    "rarity": "uncommon",
+    "identified": true,
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "properties": [
+      "mgc"
+    ],
+    "attunement": "",
+    "attuned": false,
+    "equipped": false,
+    "uses": {
+      "max": "1",
+      "recovery": [
+        {
+          "period": "day",
+          "type": "recoverAll"
+        }
+      ],
+      "autoDestroy": false,
+      "spent": 0
+    },
+    "identifier": "satchel-of-yesterday-s-bread"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326659,
+    "modifiedTime": 1785195326659,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!myNdHaawv558fl5M"
+}

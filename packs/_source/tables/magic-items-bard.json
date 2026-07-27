@@ -1,0 +1,245 @@
+{
+  "_id": "zGTvPqs63GCcwWyI",
+  "name": "Bard Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "1BJ80U6IdCiW6g8O",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326626,
+        "modifiedTime": 1785195326626,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Lute of the Second Verse",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.cv9VS2gsU3MgYRBt",
+      "description": "",
+      "_key": "!tables.results!zGTvPqs63GCcwWyI.1BJ80U6IdCiW6g8O"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "IPxQK12JWZupIsFU",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326626,
+        "modifiedTime": 1785195326626,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Encore Ribbon",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.gQoUT1bvo5ULXxN2",
+      "description": "",
+      "_key": "!tables.results!zGTvPqs63GCcwWyI.IPxQK12JWZupIsFU"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "WQPMxss3yzzuptrr",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326626,
+        "modifiedTime": 1785195326626,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Quill of the Unwritten Verse",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.9GTHkUogDLxvqC4L",
+      "description": "",
+      "_key": "!tables.results!zGTvPqs63GCcwWyI.WQPMxss3yzzuptrr"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "qLhGYF3PYuFGV6VV",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326626,
+        "modifiedTime": 1785195326626,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Tuning Fork of the True Note",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.tpvdLDDygukjhUL5",
+      "description": "",
+      "_key": "!tables.results!zGTvPqs63GCcwWyI.qLhGYF3PYuFGV6VV"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "R7CwGVpl0ppgMMpV",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326626,
+        "modifiedTime": 1785195326626,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Understudy's Mask",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.ZH5bq392UPbo8hRq",
+      "description": "",
+      "_key": "!tables.results!zGTvPqs63GCcwWyI.R7CwGVpl0ppgMMpV"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "HQyo58llgHOvCdqo",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326626,
+        "modifiedTime": 1785195326626,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Songbook of Half-Remembered Tales",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.1CRQXkb8F5Ce6NH5",
+      "description": "",
+      "_key": "!tables.results!zGTvPqs63GCcwWyI.HQyo58llgHOvCdqo"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "ov0hCRThcVKvXExQ",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326626,
+        "modifiedTime": 1785195326626,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Patron's Coin",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.bQDHdGrScKBUqwLV",
+      "description": "",
+      "_key": "!tables.results!zGTvPqs63GCcwWyI.ov0hCRThcVKvXExQ"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "SFS1CYzJo2RCG1s5",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326626,
+        "modifiedTime": 1785195326626,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Cufflinks of the Standing Ovation",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.mcaBqx1RkAOMgHMo",
+      "description": "",
+      "_key": "!tables.results!zGTvPqs63GCcwWyI.SFS1CYzJo2RCG1s5"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326626,
+    "modifiedTime": 1785195326626,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!zGTvPqs63GCcwWyI"
+}

@@ -1,0 +1,245 @@
+{
+  "_id": "UTYfCUf0JYKr1lEg",
+  "name": "Fighter Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "ESeYCo4EC1YHzJn5",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326637,
+        "modifiedTime": 1785195326637,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Gauntlet of the Second Wind's Echo",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.c7qKs0R6vOgqLjgb",
+      "description": "",
+      "_key": "!tables.results!UTYfCUf0JYKr1lEg.ESeYCo4EC1YHzJn5"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "BesZFRyPCPDKBZV2",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326637,
+        "modifiedTime": 1785195326637,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Overtime Whistle",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.S639HWG0tIWfYhdM",
+      "description": "",
+      "_key": "!tables.results!UTYfCUf0JYKr1lEg.BesZFRyPCPDKBZV2"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "CHFV45Yk6Wxd3hll",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326637,
+        "modifiedTime": 1785195326637,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Boots of the Advancing Line",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.TWln9GLnpQGvOx0R",
+      "description": "",
+      "_key": "!tables.results!UTYfCUf0JYKr1lEg.CHFV45Yk6Wxd3hll"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "0AKuG1VncQJ8EcC2",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326637,
+        "modifiedTime": 1785195326637,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Signet of the Veteran's Word",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.iVZDIOrVLFReiqcT",
+      "description": "",
+      "_key": "!tables.results!UTYfCUf0JYKr1lEg.0AKuG1VncQJ8EcC2"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "iHvJUTSkZY2fnLjQ",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326637,
+        "modifiedTime": 1785195326637,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Drillmaster's Whistle",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.MnFzyg8FWZNrAHg0",
+      "description": "",
+      "_key": "!tables.results!UTYfCUf0JYKr1lEg.iHvJUTSkZY2fnLjQ"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "sRIYJYli7K5rTyZF",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326637,
+        "modifiedTime": 1785195326637,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Grindstone of the Honest Blade",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.w0CAuskkfdp4ElRI",
+      "description": "",
+      "_key": "!tables.results!UTYfCUf0JYKr1lEg.sRIYJYli7K5rTyZF"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "3EjcgHyiA8Y6OrH8",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326637,
+        "modifiedTime": 1785195326637,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Standard-Bearer's Pole",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.tdKpfoAcVFNBnC8T",
+      "description": "",
+      "_key": "!tables.results!UTYfCUf0JYKr1lEg.3EjcgHyiA8Y6OrH8"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "lZAz96VXBfvy3Mhp",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326637,
+        "modifiedTime": 1785195326637,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Medal of the Old Campaign",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.x8VPsKFRglEugX1Q",
+      "description": "",
+      "_key": "!tables.results!UTYfCUf0JYKr1lEg.lZAz96VXBfvy3Mhp"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326637,
+    "modifiedTime": 1785195326637,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!UTYfCUf0JYKr1lEg"
+}

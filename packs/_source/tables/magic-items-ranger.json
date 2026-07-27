@@ -1,0 +1,245 @@
+{
+  "_id": "1b042v2Mmjhh5Po2",
+  "name": "Ranger Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "64eOTtEolVQCWkVv",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326646,
+        "modifiedTime": 1785195326646,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Arrowhead of the Old Hunt",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.ZZ1b80WYwPbpG5HP",
+      "description": "",
+      "_key": "!tables.results!1b042v2Mmjhh5Po2.64eOTtEolVQCWkVv"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "NfsZ2rg3nChe4Omr",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326646,
+        "modifiedTime": 1785195326646,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Tracker's Charm",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.DcQHrh6YGxj8AvpN",
+      "description": "",
+      "_key": "!tables.results!1b042v2Mmjhh5Po2.NfsZ2rg3nChe4Omr"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "v4pbWgxKSO9JGOP6",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326646,
+        "modifiedTime": 1785195326646,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Whistle of the Called Shot",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.JUHFEUdfStAlsEA4",
+      "description": "",
+      "_key": "!tables.results!1b042v2Mmjhh5Po2.v4pbWgxKSO9JGOP6"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "MceJU0sTIz5XfhwC",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326646,
+        "modifiedTime": 1785195326646,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Cloak of the Familiar Ground",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.qHmy1CWKKE20xu1t",
+      "description": "",
+      "_key": "!tables.results!1b042v2Mmjhh5Po2.MceJU0sTIz5XfhwC"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "TaxsPUXPFw3G8ZqE",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326646,
+        "modifiedTime": 1785195326646,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Quiver That Remembers",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.WL7SxTryxGGPm0bB",
+      "description": "",
+      "_key": "!tables.results!1b042v2Mmjhh5Po2.TaxsPUXPFw3G8ZqE"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "yy2lX9ZiNIb7ztd4",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326646,
+        "modifiedTime": 1785195326646,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Snare of the Patient Trapper",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.SzKjCt4JqM6GrWjO",
+      "description": "",
+      "_key": "!tables.results!1b042v2Mmjhh5Po2.yy2lX9ZiNIb7ztd4"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "jPSOdQyDOQy7Ui63",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326646,
+        "modifiedTime": 1785195326646,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Beastfriend's Whistle",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.DCEkghQQ4PmUS2pi",
+      "description": "",
+      "_key": "!tables.results!1b042v2Mmjhh5Po2.jPSOdQyDOQy7Ui63"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "GYoz8ZAeEa0beTvM",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326646,
+        "modifiedTime": 1785195326646,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Boots of the Long Trail",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.v8rDdNrHAXecbnDJ",
+      "description": "",
+      "_key": "!tables.results!1b042v2Mmjhh5Po2.GYoz8ZAeEa0beTvM"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326646,
+    "modifiedTime": 1785195326646,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!1b042v2Mmjhh5Po2"
+}

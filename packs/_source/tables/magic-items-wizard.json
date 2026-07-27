@@ -1,0 +1,245 @@
+{
+  "_id": "I9gPlibK4KAYhf7R",
+  "name": "Wizard Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "Qjopq0KJoJhaBns9",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326659,
+        "modifiedTime": 1785195326659,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Quill of the Half-Remembered Ritual",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.3HlMM7KthQfCEZTJ",
+      "description": "",
+      "_key": "!tables.results!I9gPlibK4KAYhf7R.Qjopq0KJoJhaBns9"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "3Z5p9pLrlOSnsPBL",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326659,
+        "modifiedTime": 1785195326659,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Understudy's Spellbook",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.J3qaDgIrJ5tNXDNs",
+      "description": "",
+      "_key": "!tables.results!I9gPlibK4KAYhf7R.3Z5p9pLrlOSnsPBL"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "UerXHs8gJzMMPPZB",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326659,
+        "modifiedTime": 1785195326659,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Ring of the Early Recovery",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.bi3ekFa7ECOmgm4b",
+      "description": "",
+      "_key": "!tables.results!I9gPlibK4KAYhf7R.UerXHs8gJzMMPPZB"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "CnOjhT8pp3fPkDKu",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326659,
+        "modifiedTime": 1785195326659,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Spectacles of the Marginalia",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.e4CosI08jtSqbMuN",
+      "description": "",
+      "_key": "!tables.results!I9gPlibK4KAYhf7R.CnOjhT8pp3fPkDKu"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "TqMwsXEck8rHJFfz",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326659,
+        "modifiedTime": 1785195326659,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Apprentice's Chalk",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.pXZ1kxMlbCGIA1EL",
+      "description": "",
+      "_key": "!tables.results!I9gPlibK4KAYhf7R.TqMwsXEck8rHJFfz"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "C0dIIxDy3iiHmnFi",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326659,
+        "modifiedTime": 1785195326659,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Inkwell of Borrowed Style",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.NJOZd9MqPvAXLZOB",
+      "description": "",
+      "_key": "!tables.results!I9gPlibK4KAYhf7R.C0dIIxDy3iiHmnFi"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "qTktik08CKnKVv7M",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326659,
+        "modifiedTime": 1785195326659,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Archivist's Bookmark",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.UAOgre3n0CW1cKAQ",
+      "description": "",
+      "_key": "!tables.results!I9gPlibK4KAYhf7R.qTktik08CKnKVv7M"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "C1b2Zv1b4RwLnBbk",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326659,
+        "modifiedTime": 1785195326659,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Candle of the Working Mind",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.vjbVhGrdZpM6MtdD",
+      "description": "",
+      "_key": "!tables.results!I9gPlibK4KAYhf7R.C1b2Zv1b4RwLnBbk"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326659,
+    "modifiedTime": 1785195326659,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!I9gPlibK4KAYhf7R"
+}

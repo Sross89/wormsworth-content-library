@@ -1,0 +1,245 @@
+{
+  "_id": "LiiNmnjWk9PmNACw",
+  "name": "Cleric Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "zdahP3pw2ppUtIoU",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326629,
+        "modifiedTime": 1785195326629,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Reliquary Locket of Borrowed Faith",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.073XD2JRH4KaD3zd",
+      "description": "",
+      "_key": "!tables.results!LiiNmnjWk9PmNACw.zdahP3pw2ppUtIoU"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "2JRxDRkZnGMjEnJL",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326629,
+        "modifiedTime": 1785195326629,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Doubting Censer",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.F0yX7vd60NnoNOwE",
+      "description": "",
+      "_key": "!tables.results!LiiNmnjWk9PmNACw.2JRxDRkZnGMjEnJL"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "L5Qhsrvex1hNZEOX",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326629,
+        "modifiedTime": 1785195326629,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Prayer Beads of the Unanswered",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.nsy55ptfckPOgM9y",
+      "description": "",
+      "_key": "!tables.results!LiiNmnjWk9PmNACw.L5Qhsrvex1hNZEOX"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "aeT8JvPDxy0Ft6pt",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326629,
+        "modifiedTime": 1785195326629,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Last Rites Kit",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.KP1czkOe8iw3RKCJ",
+      "description": "",
+      "_key": "!tables.results!LiiNmnjWk9PmNACw.aeT8JvPDxy0Ft6pt"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "V6HW5v2RWRfBIzZ1",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326629,
+        "modifiedTime": 1785195326629,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Vestment of the Standing Vigil",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.k3wu10bSpX3JbYul",
+      "description": "",
+      "_key": "!tables.results!LiiNmnjWk9PmNACw.V6HW5v2RWRfBIzZ1"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "UlS023ScdI1Ogvs5",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326629,
+        "modifiedTime": 1785195326629,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Almsgiver's Purse",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.c4KO9rdLTuZQExmY",
+      "description": "",
+      "_key": "!tables.results!LiiNmnjWk9PmNACw.UlS023ScdI1Ogvs5"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "jzyhQPTM6lGcsbcv",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326629,
+        "modifiedTime": 1785195326629,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Candle of the Kept Vigil",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.0UqzS9A53pFug2NU",
+      "description": "",
+      "_key": "!tables.results!LiiNmnjWk9PmNACw.jzyhQPTM6lGcsbcv"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "c71WY5YdpL6GPaTD",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326629,
+        "modifiedTime": 1785195326629,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Bell of the Last Confession",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.XZQfsFI6rRuX0TQ7",
+      "description": "",
+      "_key": "!tables.results!LiiNmnjWk9PmNACw.c71WY5YdpL6GPaTD"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326629,
+    "modifiedTime": 1785195326629,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!LiiNmnjWk9PmNACw"
+}

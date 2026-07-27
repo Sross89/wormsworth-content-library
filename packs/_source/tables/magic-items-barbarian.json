@@ -1,0 +1,245 @@
+{
+  "_id": "SAciz9nBom8ebiwP",
+  "name": "Barbarian Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "cBTmZwyJy8wDCY73",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326621,
+        "modifiedTime": 1785195326621,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Girdle of the Unbroken Rage",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.cW8Nd7CwLiYiijU2",
+      "description": "",
+      "_key": "!tables.results!SAciz9nBom8ebiwP.cBTmZwyJy8wDCY73"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "ZPvWpReFQg4eXZlJ",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326621,
+        "modifiedTime": 1785195326621,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Warpaint of the First Scar",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.TPmX2hg1Ey6SiyJG",
+      "description": "",
+      "_key": "!tables.results!SAciz9nBom8ebiwP.ZPvWpReFQg4eXZlJ"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "ff8hckP8rJ6jQxm2",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326621,
+        "modifiedTime": 1785195326621,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Necklace of Echoing Fury",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.gHBGVtRBAaj9YGxg",
+      "description": "",
+      "_key": "!tables.results!SAciz9nBom8ebiwP.ff8hckP8rJ6jQxm2"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "9zcuNyDdke37VW72",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326621,
+        "modifiedTime": 1785195326621,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Unyielding Anvil",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.4EcJ0OlWoaqRhd5s",
+      "description": "",
+      "_key": "!tables.results!SAciz9nBom8ebiwP.9zcuNyDdke37VW72"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "kvnHy0tzpWKGQmRl",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326621,
+        "modifiedTime": 1785195326621,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Tusks of the Old Beast",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.qzp2E4KekAyhL9Ty",
+      "description": "",
+      "_key": "!tables.results!SAciz9nBom8ebiwP.kvnHy0tzpWKGQmRl"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "3xaTQlNzKh4Q95Ti",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326621,
+        "modifiedTime": 1785195326621,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Drum of the War Chant",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.RteyexsV3BH4eAbl",
+      "description": "",
+      "_key": "!tables.results!SAciz9nBom8ebiwP.3xaTQlNzKh4Q95Ti"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "cjnyai5WKUJYycPC",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326621,
+        "modifiedTime": 1785195326621,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Scar-Etched Grindstone",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.nFGpTPXbkFztyK07",
+      "description": "",
+      "_key": "!tables.results!SAciz9nBom8ebiwP.cjnyai5WKUJYycPC"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "4lhXoGhLhEq7QGQ4",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326621,
+        "modifiedTime": 1785195326621,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Unspent Debt",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.vHizsbEoklHBL2hJ",
+      "description": "",
+      "_key": "!tables.results!SAciz9nBom8ebiwP.4lhXoGhLhEq7QGQ4"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326621,
+    "modifiedTime": 1785195326621,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!SAciz9nBom8ebiwP"
+}

@@ -1,0 +1,245 @@
+{
+  "_id": "bbmWg1M3iThdSV7i",
+  "name": "Monk Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "S9uMFkUziVOh542E",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326640,
+        "modifiedTime": 1785195326640,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Prayer Beads of the Extra Breath",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.GVAYMBpfi0WEIo72",
+      "description": "",
+      "_key": "!tables.results!bbmWg1M3iThdSV7i.S9uMFkUziVOh542E"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "TMrnmEmVMz7A8tXI",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326640,
+        "modifiedTime": 1785195326640,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Patient Fist Wraps",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.NBU1iHYBxTigXUlV",
+      "description": "",
+      "_key": "!tables.results!bbmWg1M3iThdSV7i.TMrnmEmVMz7A8tXI"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "9j5BAYO1XtMjYYV8",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326640,
+        "modifiedTime": 1785195326640,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Sash of the Still Water",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.8I7sSeEe9DCQfU1U",
+      "description": "",
+      "_key": "!tables.results!bbmWg1M3iThdSV7i.9j5BAYO1XtMjYYV8"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "CNA7vPX51gfprJi2",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326640,
+        "modifiedTime": 1785195326640,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Bead of the Fifth Point",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.bJaJN1Ez5nFcyj5N",
+      "description": "",
+      "_key": "!tables.results!bbmWg1M3iThdSV7i.CNA7vPX51gfprJi2"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "5qOrrT1SCJApS7eK",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326640,
+        "modifiedTime": 1785195326640,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Anklets of the Silent Step",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.7r4qBB7VeDG7oKlm",
+      "description": "",
+      "_key": "!tables.results!bbmWg1M3iThdSV7i.5qOrrT1SCJApS7eK"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "TODWvHDO5aiJDK3r",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326640,
+        "modifiedTime": 1785195326640,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Meditation Stone",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.CBVkl8cGCbzDBpeN",
+      "description": "",
+      "_key": "!tables.results!bbmWg1M3iThdSV7i.TODWvHDO5aiJDK3r"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "u3fRTInjkeokBJYH",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326640,
+        "modifiedTime": 1785195326640,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Wrapped Knuckles of the Old Master",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.VX36fPoXDBps7DWE",
+      "description": "",
+      "_key": "!tables.results!bbmWg1M3iThdSV7i.u3fRTInjkeokBJYH"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "rOAwogZ3uBJ7uJnY",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326640,
+        "modifiedTime": 1785195326640,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Wandering Monk's Bowl",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.xuWqYbQs1C5c715R",
+      "description": "",
+      "_key": "!tables.results!bbmWg1M3iThdSV7i.rOAwogZ3uBJ7uJnY"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326640,
+    "modifiedTime": 1785195326640,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!bbmWg1M3iThdSV7i"
+}

@@ -1,0 +1,245 @@
+{
+  "_id": "o2f0ypB0wAhkRuUb",
+  "name": "Paladin Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "209vM4ju8Hxt5nzt",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326643,
+        "modifiedTime": 1785195326643,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Gauntlet of the Held Smite",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.v8NYL7q1Yf2mEsU7",
+      "description": "",
+      "_key": "!tables.results!o2f0ypB0wAhkRuUb.209vM4ju8Hxt5nzt"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "2ya8c7nbnyuIFgCw",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326643,
+        "modifiedTime": 1785195326643,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Overflowing Font",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.jdOdDwwTXsjnqgK6",
+      "description": "",
+      "_key": "!tables.results!o2f0ypB0wAhkRuUb.2ya8c7nbnyuIFgCw"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "bdETt8QBiDWRZ05A",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326643,
+        "modifiedTime": 1785195326643,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Signet of the Sworn Oath",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.P2nxoPSlnzppd6J7",
+      "description": "",
+      "_key": "!tables.results!o2f0ypB0wAhkRuUb.bdETt8QBiDWRZ05A"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "JfPSV8JYqyfDeklz",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326643,
+        "modifiedTime": 1785195326643,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Last Stand Spurs",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.9eT2jN5x9GAJ4Rdh",
+      "description": "",
+      "_key": "!tables.results!o2f0ypB0wAhkRuUb.JfPSV8JYqyfDeklz"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "55IKUbLsWKyD9BkX",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326643,
+        "modifiedTime": 1785195326643,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Aegis Locket of the Sworn Ally",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.f4WOQ4EwnZjb8EwF",
+      "description": "",
+      "_key": "!tables.results!o2f0ypB0wAhkRuUb.55IKUbLsWKyD9BkX"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "DMs6CNfjFmAW0acn",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326643,
+        "modifiedTime": 1785195326643,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Pilgrim's Coin",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.CUctXPPI9UKuWAdS",
+      "description": "",
+      "_key": "!tables.results!o2f0ypB0wAhkRuUb.DMs6CNfjFmAW0acn"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "vUeYnDHQvnaCTrQL",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326643,
+        "modifiedTime": 1785195326643,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Warhorse's Bell",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.cyAlMa3buyKA30l8",
+      "description": "",
+      "_key": "!tables.results!o2f0ypB0wAhkRuUb.vUeYnDHQvnaCTrQL"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "vYfNqJSnZuSkwSCl",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326643,
+        "modifiedTime": 1785195326643,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Banner of the Kept Word",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.Mr2d4io0Oib17UfO",
+      "description": "",
+      "_key": "!tables.results!o2f0ypB0wAhkRuUb.vYfNqJSnZuSkwSCl"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326643,
+    "modifiedTime": 1785195326643,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!o2f0ypB0wAhkRuUb"
+}

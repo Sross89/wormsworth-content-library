@@ -1,0 +1,245 @@
+{
+  "_id": "0vk9R6QepbN06ihf",
+  "name": "Warlock Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "SR0fHh3VBQu8jFOf",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326656,
+        "modifiedTime": 1785195326656,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Ring of the Borrowed Invocation",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.Gvc2lpBTh0nEYcAj",
+      "description": "",
+      "_key": "!tables.results!0vk9R6QepbN06ihf.SR0fHh3VBQu8jFOf"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "szBHs7cHrWM1bdAH",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326656,
+        "modifiedTime": 1785195326656,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Patron's Whisper",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.GMW56YPiJe45jSWQ",
+      "description": "",
+      "_key": "!tables.results!0vk9R6QepbN06ihf.szBHs7cHrWM1bdAH"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "7GDiUshLJ20Smrcd",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326656,
+        "modifiedTime": 1785195326656,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Locket of the Short Rest's Grace",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.bAAhdKi4eujyjHzj",
+      "description": "",
+      "_key": "!tables.results!0vk9R6QepbN06ihf.7GDiUshLJ20Smrcd"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "uTefWb3OJOyEREDK",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326656,
+        "modifiedTime": 1785195326656,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Sigil of the Unseen Pact",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.NJheCrfWDwHEztSh",
+      "description": "",
+      "_key": "!tables.results!0vk9R6QepbN06ihf.uTefWb3OJOyEREDK"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "Ml1c4tVmnbkQ0tG2",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326656,
+        "modifiedTime": 1785195326656,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Bargainer's Coin",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.em38ab8Jue24vJT3",
+      "description": "",
+      "_key": "!tables.results!0vk9R6QepbN06ihf.Ml1c4tVmnbkQ0tG2"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "UIAlxtUIxbKTP1oh",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326656,
+        "modifiedTime": 1785195326656,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Candle of the Otherwhere",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.K0aGqgnWlcnaXKFC",
+      "description": "",
+      "_key": "!tables.results!0vk9R6QepbN06ihf.UIAlxtUIxbKTP1oh"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "lNnzC7NEE1weSGld",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326656,
+        "modifiedTime": 1785195326656,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Familiar's Collar",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.VUiCdf5lk0DGz1q2",
+      "description": "",
+      "_key": "!tables.results!0vk9R6QepbN06ihf.lNnzC7NEE1weSGld"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "zXtjwbVKKv8mTO1U",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326656,
+        "modifiedTime": 1785195326656,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Grimoire Page of the Old Debt",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.X8l91xPGQsOZhEzA",
+      "description": "",
+      "_key": "!tables.results!0vk9R6QepbN06ihf.zXtjwbVKKv8mTO1U"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326656,
+    "modifiedTime": 1785195326656,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!0vk9R6QepbN06ihf"
+}

@@ -1,0 +1,245 @@
+{
+  "_id": "9KpON2OjwWRE5wzv",
+  "name": "Rogue Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "vkejH84N4uu6Wxlv",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326649,
+        "modifiedTime": 1785195326649,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Ring of the Missed Beat",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.O6WiEGtBbmyH0DTE",
+      "description": "",
+      "_key": "!tables.results!9KpON2OjwWRE5wzv.vkejH84N4uu6Wxlv"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "LDXCEqUiyV8XqA8N",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326649,
+        "modifiedTime": 1785195326649,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Second-Story Gloves",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.TyIn0Xmvuc2szQR3",
+      "description": "",
+      "_key": "!tables.results!9KpON2OjwWRE5wzv.LDXCEqUiyV8XqA8N"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "mKrCn5BHxDIplwyY",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326649,
+        "modifiedTime": 1785195326649,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Lockpicks of the Last Try",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.8gZjBDV5Cbhk4FSb",
+      "description": "",
+      "_key": "!tables.results!9KpON2OjwWRE5wzv.mKrCn5BHxDIplwyY"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "lMrieIuMLGnftG6P",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326649,
+        "modifiedTime": 1785195326649,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Informant's Button",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.vK4wsk1VyHNUMZgZ",
+      "description": "",
+      "_key": "!tables.results!9KpON2OjwWRE5wzv.lMrieIuMLGnftG6P"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "Y7kCVJLwL3ZPCQs3",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326649,
+        "modifiedTime": 1785195326649,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Cloak of the Turned Back",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.6Nh9jniER4fTf9bV",
+      "description": "",
+      "_key": "!tables.results!9KpON2OjwWRE5wzv.Y7kCVJLwL3ZPCQs3"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "5hSReIlCRwddUidx",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326649,
+        "modifiedTime": 1785195326649,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Fence's Loupe",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.uCp0gKWx78kE1WEv",
+      "description": "",
+      "_key": "!tables.results!9KpON2OjwWRE5wzv.5hSReIlCRwddUidx"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "P39V8lOzlOsubC3j",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326649,
+        "modifiedTime": 1785195326649,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Marked Cards of the Honest Cheat",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.fwFNQPJv0unFX1PD",
+      "description": "",
+      "_key": "!tables.results!9KpON2OjwWRE5wzv.P39V8lOzlOsubC3j"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "mGhLEHvOmIwEmet9",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326649,
+        "modifiedTime": 1785195326649,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Boots of the Second Exit",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.ffc64Y8H0yKipXbj",
+      "description": "",
+      "_key": "!tables.results!9KpON2OjwWRE5wzv.mGhLEHvOmIwEmet9"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326649,
+    "modifiedTime": 1785195326649,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!9KpON2OjwWRE5wzv"
+}

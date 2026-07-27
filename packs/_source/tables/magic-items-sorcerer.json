@@ -1,0 +1,245 @@
+{
+  "_id": "514vnNk3r5Ypomnb",
+  "name": "Sorcerer Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "2GoM0fvRHmocJnLr",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326653,
+        "modifiedTime": 1785195326653,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Ring of the Unlearned Metamagic",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.lWkehgtNRlbfvsIn",
+      "description": "",
+      "_key": "!tables.results!514vnNk3r5Ypomnb.2GoM0fvRHmocJnLr"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "U6jzFYyq8OwFVWOe",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326653,
+        "modifiedTime": 1785195326653,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Font of the Second Surge",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.2tluMuDKbl0yQiCb",
+      "description": "",
+      "_key": "!tables.results!514vnNk3r5Ypomnb.U6jzFYyq8OwFVWOe"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "yiYi5mtj7smiwwqV",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326653,
+        "modifiedTime": 1785195326653,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Signet of the Wild Surge",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.nlUZOA3hFT119aWT",
+      "description": "",
+      "_key": "!tables.results!514vnNk3r5Ypomnb.yiYi5mtj7smiwwqV"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "I5XCc5RfPdryjqKK",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326653,
+        "modifiedTime": 1785195326653,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Locket of the Unspent Gift",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.hKr2CvufRvnb1T92",
+      "description": "",
+      "_key": "!tables.results!514vnNk3r5Ypomnb.I5XCc5RfPdryjqKK"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "Uqhyvtr4C2tD3iOS",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326653,
+        "modifiedTime": 1785195326653,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Bloodline Coin",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.GpwZzDveDkWQTZ9D",
+      "description": "",
+      "_key": "!tables.results!514vnNk3r5Ypomnb.Uqhyvtr4C2tD3iOS"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "2MOSjyrXDFenLcMH",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326653,
+        "modifiedTime": 1785195326653,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Gloves of the Steady Surge",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.wTD4yS4WNBsMtjRA",
+      "description": "",
+      "_key": "!tables.results!514vnNk3r5Ypomnb.2MOSjyrXDFenLcMH"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "UvjbyQxOscyuMw0M",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326653,
+        "modifiedTime": 1785195326653,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Untraceable Spark",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.oXaONc7ku9u3ycPQ",
+      "description": "",
+      "_key": "!tables.results!514vnNk3r5Ypomnb.UvjbyQxOscyuMw0M"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "Xad4ZtHiSXFuhWRi",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326653,
+        "modifiedTime": 1785195326653,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Charm of the Familiar Pulse",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.mJKhQQLeK6sMeVMk",
+      "description": "",
+      "_key": "!tables.results!514vnNk3r5Ypomnb.Xad4ZtHiSXFuhWRi"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326653,
+    "modifiedTime": 1785195326653,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!514vnNk3r5Ypomnb"
+}

@@ -1,0 +1,1379 @@
+{
+  "_id": "uW9fM3dThsHBVHB9",
+  "name": "Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "ApbBvlgkqMu784Z3",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Bottomless Waterskin",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.VWRoVcuZHtoCsO2b",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.ApbBvlgkqMu784Z3"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "oGEyNMmLXeVjzTWT",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Confessor's Journal",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.pVpIdwwjEb3GB1Yz",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.oGEyNMmLXeVjzTWT"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "CokGTPV8JLMVIdw0",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Candle of Honest Light",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.u0NWcV2yfzZ9Zr92",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.CokGTPV8JLMVIdw0"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "UuvC4JEVnditHF1s",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Coin of Second Guessing",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.9lzOkCxNRFq9CgId",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.UuvC4JEVnditHF1s"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "grauCrxJa3q2Rfo8",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Umbrella of Fair Weather",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.1Zqpq8pPz9h84Oy7",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.grauCrxJa3q2Rfo8"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "M3rm8edb53hijWrX",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Quiet Bell",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.y8Ib5gsnmv6TiMMf",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.M3rm8edb53hijWrX"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "nnh8RRQ6xqFm7toX",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Patient Hourglass",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.hhvkd8IUUzQB4tkS",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.nnh8RRQ6xqFm7toX"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "A2ES7tvorMBSvuba",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Locket of the Unfinished Letter",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.pETNihmLD7wO4VLR",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.A2ES7tvorMBSvuba"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "pSo6Zd9rhM7bxItx",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Boots That Remember",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.mehWvDpVvAIbcoHh",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.pSo6Zd9rhM7bxItx"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "4A92FdpHrqAQmsTw",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Listening Cup",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.ZmNbO0jHDcM9zaMR",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.4A92FdpHrqAQmsTw"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "4MuQtku7HiT3V66f",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Ink That Isn't There Yet",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.MB1F62UchjEPxtDv",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.4MuQtku7HiT3V66f"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "CWFIc5BvFfqcAiCR",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Doubtful Compass",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.O11igY4PjQNy8SYc",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.CWFIc5BvFfqcAiCR"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "60Idiotn7uCY5JPZ",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Ever-Warm Coal",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.Q5VL3np3oBzeBgpN",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.60Idiotn7uCY5JPZ"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "c75zogC7wwV0N2mP",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Mask of Borrowed Faces",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.gtOtwlAra9Dlldfb",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.c75zogC7wwV0N2mP"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "CrC5X8i48QcY4Nn2",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Weeping Stone",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.QMJmZjpEqHn32GUM",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.CrC5X8i48QcY4Nn2"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "7zwX6n0saYyLxknY",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Satchel of Yesterday's Bread",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.myNdHaawv558fl5M",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.7zwX6n0saYyLxknY"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "oNrB0nCf1gcYBDdz",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Arguing Dice",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.tm9aZ7gAdvE67c0t",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.oNrB0nCf1gcYBDdz"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "RUu4ZNLQQqGIMmBT",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Cloak of the Last Guest",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.8Z3jqsh78QJwpbga",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.RUu4ZNLQQqGIMmBT"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "m6ClnVcRZqdL37lO",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Unlockable Box",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.aNd03tVtMoDPg2pU",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.m6ClnVcRZqdL37lO"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "60ZcYH6lzruaAHnk",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Spectacles of the Second Read",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.ee8VBlr8opfJyPDq",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.60ZcYH6lzruaAHnk"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "bjnNmHuUQSKQoxOW",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Migrant Shadow",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.vysg1yIC84ffvoei",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.bjnNmHuUQSKQoxOW"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "2tje0e8lHSReLFXK",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Flask of Borrowed Courage",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.3gXpk0nRxFiYKbTx",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.2tje0e8lHSReLFXK"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "0r3f0ZDtrtPfuNzv",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Cartographer's Thimble",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.rayoJpUknUeppf9r",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.0r3f0ZDtrtPfuNzv"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "HxKwMC1O8wTFt76d",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Necklace of Kept Promises",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.Qn4xG8exzGHCdyEn",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.HxKwMC1O8wTFt76d"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "IGcYKQj4JWeQKGnu",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Second Opinion Mirror",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.4e7HTshJJWLaHMGq",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.IGcYKQj4JWeQKGnu"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "gI2znsC42CirlThS",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Lantern of the Missing",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.9FeUEoMh9TNAsrtA",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.gI2znsC42CirlThS"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "MCfJ6gLuTAtwxqzF",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Patchwork Umbrella",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.D5g7CbVsSIvyF5vQ",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.MCfJ6gLuTAtwxqzF"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "kHC2lF5kqmVByluv",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Whittled Bird That Sings Once",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.luCUX9oEriPrX8yn",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.kHC2lF5kqmVByluv"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "F36dM3fK5fEcWRY0",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Debt Collector's Purse",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.gVV6HsH3OajlinFo",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.F36dM3fK5fEcWRY0"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "CJqJ3ye8QFJ59QQP",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Ring of the Familiar Stranger",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.hduhskM2T6bmzMIB",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.CJqJ3ye8QFJ59QQP"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "dpgf8NYlrfuJVRIw",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Anchor That Isn't Heavy",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.UBUBUfNaOZ4ufjB1",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.dpgf8NYlrfuJVRIw"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "rCgnTpf9cLpni1zE",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Salt That Remembers the Sea",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.sLNTfIIq7ML8U6l7",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.rCgnTpf9cLpni1zE"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "6846P7ijZ7VxIO1j",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Loom of Old Patterns",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.Yt5aiVtYAupMXd7k",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.6846P7ijZ7VxIO1j"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "KGzF9bdpG2JKLLbv",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Tinderbox of the First Fire",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.KlD5LRbZnZIhUQAM",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.KGzF9bdpG2JKLLbv"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "TnAo9Ew43YcwJebE",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Cartomancer's Blank Card",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.mVUWn31mmnIVtopm",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.TnAo9Ew43YcwJebE"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "rB9iXJzgy4sHk2YG",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Bell Jar of Held Breath",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.YcomPDIQF7GR5DEA",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.rB9iXJzgy4sHk2YG"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "aYa4bm2nGv68HrrC",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Widow's Needle",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.v7plwaTLYlZNGlDP",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.aYa4bm2nGv68HrrC"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "eAcdM4FhPiwENMZM",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Jar of Quiet Company",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.oREy0ljBD3eNpm7N",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.eAcdM4FhPiwENMZM"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "bbtxMXX5rURww7jL",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Roll on the Barbarian Table",
+      "documentUuid": "Compendium.wormsworth-content-library.tables.RollTable.SAciz9nBom8ebiwP",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.bbtxMXX5rURww7jL"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        40,
+        40
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "9l5Tnj3Y7Y2iuZtb",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Roll on the Bard Table",
+      "documentUuid": "Compendium.wormsworth-content-library.tables.RollTable.zGTvPqs63GCcwWyI",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.9l5Tnj3Y7Y2iuZtb"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "5Tmy5XsZAcDxwohU",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Roll on the Cleric Table",
+      "documentUuid": "Compendium.wormsworth-content-library.tables.RollTable.LiiNmnjWk9PmNACw",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.5Tmy5XsZAcDxwohU"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "Q0ffZL3QcI9LGuhb",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Roll on the Druid Table",
+      "documentUuid": "Compendium.wormsworth-content-library.tables.RollTable.gu6JThfz7V8pJ80x",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.Q0ffZL3QcI9LGuhb"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        43,
+        43
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "7Rq3aw5j2Lydqcdi",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Roll on the Fighter Table",
+      "documentUuid": "Compendium.wormsworth-content-library.tables.RollTable.UTYfCUf0JYKr1lEg",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.7Rq3aw5j2Lydqcdi"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        44,
+        44
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "CZERRS8KKe32clCd",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Roll on the Monk Table",
+      "documentUuid": "Compendium.wormsworth-content-library.tables.RollTable.bbmWg1M3iThdSV7i",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.CZERRS8KKe32clCd"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "AaeyinF75DAmvb3c",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Roll on the Paladin Table",
+      "documentUuid": "Compendium.wormsworth-content-library.tables.RollTable.o2f0ypB0wAhkRuUb",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.AaeyinF75DAmvb3c"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "2COABBi0GtrUy6qe",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Roll on the Ranger Table",
+      "documentUuid": "Compendium.wormsworth-content-library.tables.RollTable.1b042v2Mmjhh5Po2",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.2COABBi0GtrUy6qe"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        47,
+        47
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "xFsd82bhQvglKbD8",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Roll on the Rogue Table",
+      "documentUuid": "Compendium.wormsworth-content-library.tables.RollTable.9KpON2OjwWRE5wzv",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.xFsd82bhQvglKbD8"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        48,
+        48
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "KZZAhNw0B438GHIi",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Roll on the Sorcerer Table",
+      "documentUuid": "Compendium.wormsworth-content-library.tables.RollTable.514vnNk3r5Ypomnb",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.KZZAhNw0B438GHIi"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        49,
+        49
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "qVcde9rzY2Xr64rL",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Roll on the Warlock Table",
+      "documentUuid": "Compendium.wormsworth-content-library.tables.RollTable.0vk9R6QepbN06ihf",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.qVcde9rzY2Xr64rL"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        50,
+        50
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "xPlCu3xzmAIkP1X6",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326672,
+        "modifiedTime": 1785195326672,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Roll on the Wizard Table",
+      "documentUuid": "Compendium.wormsworth-content-library.tables.RollTable.I9gPlibK4KAYhf7R",
+      "description": "",
+      "_key": "!tables.results!uW9fM3dThsHBVHB9.xPlCu3xzmAIkP1X6"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326672,
+    "modifiedTime": 1785195326672,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d50",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!uW9fM3dThsHBVHB9"
+}

@@ -1,0 +1,245 @@
+{
+  "_id": "gu6JThfz7V8pJ80x",
+  "name": "Druid Uncommon Magic Items",
+  "img": "icons/svg/d20-black.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "HcpKPDtSZwl48E0S",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326633,
+        "modifiedTime": 1785195326633,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Collar of the Second Skin",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.aAqQFRdL5n7pMiq9",
+      "description": "",
+      "_key": "!tables.results!gu6JThfz7V8pJ80x.HcpKPDtSZwl48E0S"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "6vNGxI9JPZEOsTOf",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326633,
+        "modifiedTime": 1785195326633,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Molting Bracer",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.erooDwLrA0xoWdfn",
+      "description": "",
+      "_key": "!tables.results!gu6JThfz7V8pJ80x.6vNGxI9JPZEOsTOf"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "0adYxbh33HgQ29jy",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326633,
+        "modifiedTime": 1785195326633,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Acorn of the Waiting Oak",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.g4leffxIIImjKa9B",
+      "description": "",
+      "_key": "!tables.results!gu6JThfz7V8pJ80x.0adYxbh33HgQ29jy"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "Xzx2nSjF6MUCUSlx",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326633,
+        "modifiedTime": 1785195326633,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Whisker of the Borrowed Instinct",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.GyvHcttBHB7abwKR",
+      "description": "",
+      "_key": "!tables.results!gu6JThfz7V8pJ80x.Xzx2nSjF6MUCUSlx"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "1K1Lm9l4TqfBWzIv",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326633,
+        "modifiedTime": 1785195326633,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Druid's Second Skin",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.nZ58r7i8sdgdaIRT",
+      "description": "",
+      "_key": "!tables.results!gu6JThfz7V8pJ80x.1K1Lm9l4TqfBWzIv"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "dBnJG4VblNKRwrq5",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326633,
+        "modifiedTime": 1785195326633,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Bundle of the Quiet Growth",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.qUju8gpvHsTrGzga",
+      "description": "",
+      "_key": "!tables.results!gu6JThfz7V8pJ80x.dBnJG4VblNKRwrq5"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "G9bmpApejqaUlQbH",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326633,
+        "modifiedTime": 1785195326633,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "The Weatherwatcher's Feather",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.3na33xjP4uS2V7dP",
+      "description": "",
+      "_key": "!tables.results!gu6JThfz7V8pJ80x.G9bmpApejqaUlQbH"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "img": "icons/svg/d20-black.svg",
+      "_id": "dbEzxSy3g5pWULRi",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "13.347",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": 1785195326633,
+        "modifiedTime": 1785195326633,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "name": "Jar of Sleeping Spores",
+      "documentUuid": "Compendium.wormsworth-content-library.items.Item.oWePoc6ejbVhmVnV",
+      "description": "",
+      "_key": "!tables.results!gu6JThfz7V8pJ80x.dbEzxSy3g5pWULRi"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "13.347",
+    "systemId": null,
+    "systemVersion": null,
+    "createdTime": 1785195326633,
+    "modifiedTime": 1785195326633,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "formula": "1d8",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!gu6JThfz7V8pJ80x"
+}
