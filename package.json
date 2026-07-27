@@ -1,0 +1,9 @@
+{
+  "name": "wormsworth-content-library",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Build scripts for Wormsworth's Content Library. Not a runtime dependency of the module itself.",
+  "scripts": {
+    "build:packs": "node scripts/build-packs.mjs"
+  }
+}
